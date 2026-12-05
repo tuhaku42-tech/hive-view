@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did I Get Paid? Confirming a Bitcoin Payment (free excerpt)</title>
+<style>
+  body{font-family:Helvetica,Arial,sans-serif;background:#FFFDF5;color:#222;margin:12px auto;max-width:800px;line-height:1.5;padding:0 16px 32px}
+  h1{font-size:22px;margin:16px 0 8px}
+  h2{font-size:18px;margin:24px 0 8px}
+  h3{font-size:16px;margin:20px 0 8px}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 12px;padding-left:1.3em}
+  li{margin:0 0 8px}
+  a{color:#1565C0}
+  code{font-size:0.95em;word-break:break-all}
+  hr{border:none;border-top:1px solid #ddd;margin:24px 0}
+  .cta{border:1px solid #ddd;border-radius:10px;background:#fff;padding:16px 18px;margin:28px 0}
+  .cta h2{margin-top:0}
+  .nav{font-size:14px;margin:12px 0 0}
+</style>
+</head>
+<body>
+<p class="nav"><a href="../index.html">BTC Hive flowchart</a></p>
+
+<h1>Did I Get Paid? Confirming a Bitcoin Payment</h1>
+
+<p>A plain-English guide for new Bitcoin users and small merchants</p>
+
+<p>December 2026</p>
+
+<p>This guide was drafted with AI assistance and reviewed with automated checks.</p>
+
+<p><strong>This is not financial, legal, or tax advice.</strong> It explains how to check a public Bitcoin payment. It does not tell you whether to accept Bitcoin, what prices to set, or how to treat payments for accounting or tax purposes. For advice of that kind, consult a qualified professional.</p>
+
+<p><strong>Never share your seed phrase, private keys, or wallet recovery words with anyone.</strong> No payment check requires them. Anyone who asks for them is trying to steal your bitcoin.</p>
+
+<p>mempool.space, blockstream.info, and any other explorers or services named in this guide are independent and are named for reference only. Their mention is not an affiliation, sponsorship, or endorsement.</p>
+
+<p>The full guide is provided as-is, without warranty, and licensed for the purchaser's own use only. Resale, redistribution, or republishing is not permitted.</p>
+
+<p>This page is a free excerpt from the 12-page guide. It includes the introduction, the section on checking a payment on two explorers, and the “Did I get paid?” checklist. The remaining sections are in the full guide, linked at the end of this page.</p>
+
+<hr>
+
+<h2>How to use this guide</h2>
+
+<p>If someone says they paid you in bitcoin, you should be able to check that claim yourself. This guide covers two kinds of payment:</p>
+
+<ul>
+<li><strong>On-chain payments</strong>, which appear on the Bitcoin blockchain and can be looked up with a transaction ID (txid) on a public block explorer.</li>
+<li><strong>Lightning payments</strong>, which are usually settled inside the Lightning Network and do <strong>not</strong> appear as a normal blockchain transaction. A block explorer will not show them.</li>
+</ul>
+
+<p>The sections below cover how to read an on-chain transaction, confirm that it pays your address, understand unconfirmed payments and replacements, choose a confirmation policy, spot common scams, and compare Lightning. A one-page checklist, an FAQ, and a glossary follow.</p>
+
+<p>Example transaction IDs and addresses, such as <code>&lt;your-txid&gt;</code> and <code>&lt;your-address&gt;</code>, are placeholders, not real payments.</p>
+
+<p>The only reliable check of an on-chain payment is this: an output pays the exact address you gave the payer, for the exact amount you expected, and the transaction has as many confirmations as you require. A screenshot, a chat message, or a tracking link the payer chose for you is not enough.</p>
+
+<hr>
+
+<h2>2. Checking a payment on two explorers</h2>
+
+<h3>Why two explorers</h3>
+
+<p>A <strong>block explorer</strong> lets you look up transactions, addresses, and blocks. This guide uses two independent public explorers: <a href="https://mempool.space">mempool.space</a> and <a href="https://blockstream.info">blockstream.info</a>.</p>
+
+<p>Use both. One site can be wrong, slow, on the wrong network, or a lookalike page. If both agree on the address, amount, and status, you can trust the result more than a screenshot or a payer-supplied link. You do not need an account. Never paste a seed phrase into an explorer; these sites are for public data only.</p>
+
+<h3>Step by step on mempool.space</h3>
+
+<ol>
+<li>Open <code>https://mempool.space</code> yourself and check the domain. Do not start from a payer link or a search-result lookalike until you have confirmed the domain.</li>
+<li>Confirm you are on <strong>Bitcoin mainnet</strong>. Paths such as <code>/testnet</code>, <code>/testnet4</code>, <code>/signet</code>, or <code>/liquid</code> are not mainnet. A testnet transaction can look real and is worth nothing on mainnet.</li>
+<li>Paste <code>&lt;your-txid&gt;</code> into search, or open <code>https://mempool.space/tx/&lt;your-txid&gt;</code> (no spaces).</li>
+<li>Review the outputs, amounts, and status as described below.</li>
+<li>You can also open <code>https://mempool.space/address/&lt;your-address&gt;</code> for recent payments to that address. That helps if you lack a txid, but it does not replace reading the transaction.</li>
+</ol>
+
+<h3>Step by step on blockstream.info</h3>
+
+<ol>
+<li>Open <code>https://blockstream.info</code> yourself and check the domain.</li>
+<li>Confirm you are on Bitcoin mainnet, not <code>/testnet</code>, <code>/testnet4</code>, <code>/signet</code>, or <code>/liquid</code>.</li>
+<li>Paste <code>&lt;your-txid&gt;</code> into search, or open <code>https://blockstream.info/tx/&lt;your-txid&gt;</code>.</li>
+<li>Compare the outputs, amounts, and status with mempool.space.</li>
+<li>The address page is <code>https://blockstream.info/address/&lt;your-address&gt;</code>.</li>
+</ol>
+
+<h3>What to look for</h3>
+
+<p>Require all three of these to match your invoice, on both explorers.</p>
+
+<p><strong>1. The exact address.</strong> An output must pay exactly the address you gave the payer. Compare the whole string, not the first and last few characters. Copy your expected address from your own wallet, not from the payer’s message.</p>
+
+<p>Bech32 addresses (starting with <code>bc1</code>) are usually lowercase; legacy addresses (starting with <code>1</code> or <code>3</code>) are mixed-case.</p>
+
+<p><strong>2. The amount, in sats and in BTC.</strong> Read the amount on that same output, not the total of all outputs or inputs. If you invoiced 20,000 sats, an output of 0.00020000 BTC to your address matches; 0.00002000 BTC does not. If two outputs pay your address, add them — legitimate, but unusual for a simple invoice.</p>
+
+<p><strong>3. The status.</strong> Explorers typically show:</p>
+
+<ul>
+<li><strong>Unconfirmed</strong> (“in mempool” or “0 confirmations”): seen, but not in a block. It can still be replaced, delayed, or dropped. The full guide covers this in detail.</li>
+<li><strong>Confirmed</strong>, with a block height and a confirmation count that rises as new blocks are added.</li>
+<li><strong>Replaced</strong>, or missing from the mempool. If a replacement txid is shown, start the check again on that new txid.</li>
+</ul>
+
+<h3>If the explorers disagree, or the txid is not found</h3>
+
+<p>If the explorers disagree, or only one finds the transaction, do not treat the invoice as paid. Wait a few minutes, check both again, and confirm both URLs are mainnet with the txid pasted in full.</p>
+
+<p>If neither finds the txid, it may be mistyped, sent on another network (testnet, Liquid, or another cryptocurrency), not yet broadcast, already dropped, or fake. “Not found” is not proof of payment. Do not release goods or mark the invoice paid yet.</p>
+
+<hr>
+
+<h2>8. “Did I get paid?” checklist</h2>
+
+<p>Use this page when a payment claim comes in. If you cannot tick the items that apply, you do not yet have a confirmed payment.</p>
+
+<h3>For every payment</h3>
+
+<ul>
+<li>I know whether the payer was supposed to pay <strong>on-chain</strong> or with <strong>Lightning</strong>.</li>
+<li>I am looking at <strong>my</strong> wallet or at explorers <strong>I opened myself</strong>, not only at a screenshot or a link the payer sent.</li>
+<li>The amount I see is the amount I invoiced (or more, if I am prepared to handle an overpayment).</li>
+<li>I have not been asked for a seed phrase, recovery words, or a private key, and I would refuse if I were.</li>
+<li>I am not being rushed into releasing goods, sending a refund, or “verifying” anything out of band.</li>
+</ul>
+
+<h3>If it is an on-chain payment</h3>
+
+<ul>
+<li>I have a 64-character hexadecimal txid, or I found a candidate transaction on my own address page.</li>
+<li>I opened <code>https://mempool.space/tx/&lt;your-txid&gt;</code> on Bitcoin mainnet, not testnet, signet, or Liquid.</li>
+<li>I opened <code>https://blockstream.info/tx/&lt;your-txid&gt;</code> on Bitcoin mainnet as well.</li>
+<li>Both explorers show an output to <strong>exactly</strong> my receiving address.</li>
+<li>Both explorers show the <strong>expected amount</strong> on that output (checked in sats and in BTC).</li>
+<li>Both explorers agree on the <strong>status</strong>.</li>
+<li>If it is unconfirmed, I understand it can still be replaced or dropped, and I am following my confirmation policy.</li>
+<li>If it was replaced, I have started over with the new txid and have not treated the old one as paid.</li>
+<li>It has at least as many <strong>confirmations</strong> as my policy requires for this amount (for example: 0 only for trivial amounts at my own risk; 1 for small; 3 for medium; 6 or more for large — common practice, not a rule).</li>
+<li>I am not shipping, marking the invoice paid, or sending a refund until those confirmations are reached.</li>
+</ul>
+
+<h3>If it is a Lightning payment</h3>
+
+<ul>
+<li>I issued the invoice (or offer) from my own wallet or merchant tool.</li>
+<li>That same invoice is marked <strong>settled</strong> or <strong>paid</strong> in my wallet or tool, for the expected amount.</li>
+<li>I am not trying to look the payment up on a block explorer, and I do not expect a txid.</li>
+<li>If I use a custodial or hosted tool, I understand that I am relying on that tool’s settled status.</li>
+<li>The invoice had not expired unpaid, and I have not reused a stale single-use invoice as proof of a new one.</li>
+</ul>
+
+<p>If those checks pass, you have a reasonable basis to treat the payment as received under the method and policy you chose. If they do not, keep waiting, ask for a proper txid or a new Lightning invoice, or treat it as not yet received.</p>
+
+<div class="cta">
+<h2>Get the full 12-page guide</h2>
+<p>The complete guide is a 12-page PDF for $7:</p>
+<p><a href="https://tuhaku.gumroad.com/l/bqmcr">https://tuhaku.gumroad.com/l/bqmcr</a></p>
+</div>
+</body>
+</html>
