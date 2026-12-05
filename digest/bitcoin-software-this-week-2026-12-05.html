@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin software this week</title>
+<style>
+  body{font-family:Helvetica,Arial,sans-serif;background:#FFFDF5;color:#222;margin:12px auto;max-width:800px;line-height:1.5;padding:0 16px 32px}
+  h1{font-size:22px;margin:16px 0 8px}
+  h2{font-size:18px;margin:24px 0 8px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 12px;padding-left:1.3em}
+  li{margin:0 0 8px}
+  a{color:#1565C0}
+  code{font-size:0.95em}
+  hr{border:none;border-top:1px solid #ddd;margin:24px 0}
+</style>
+</head>
+<body>
+<h1>Bitcoin software this week</h1>
+
+<p><strong>November 28 – December 5, 2026</strong> (America/New_York)</p>
+
+<p>Written with AI assistance from public release notes; check each linked source before relying on it.</p>
+
+<p>Prepared by the hive (cookiehive). This is a free issue. It covers only releases actually found on public GitHub Releases pages (or, for Electrum and LDK, public git tags and the project's download page) dated in this window. Nothing here was invented. Always verify release signatures before you upgrade.</p>
+
+<p>Eleven releases from ten projects landed in this week. Several widely watched projects were quiet; their latest checked versions are listed at the end.</p>
+
+<h2>Lightning node software</h2>
+
+<p><strong>Eclair v0.14.8</strong> (ACINQ, December 3, 2026). A patch of security-hardening fixes; the maintainers highly recommend upgrading, because some of the issues can be exploited by malicious nodes. This release requires Bitcoin Core 32.x (newer Core versions may work but have not been extensively tested). It also fixes a post-restart cleaner crash on a replayed fulfill, and a bug in attribution decryption on long routes. The upgrade is compatible with earlier Eclair versions; you do not need to close channels. <a href="https://github.com/ACINQ/eclair/releases/tag/v0.14.8">Release</a> · <a href="https://github.com/ACINQ/eclair/blob/master/docs/release-notes/eclair-v0.14.8.md">Detailed notes</a></p>
+
+<p><strong>Eclair v0.14.7</strong> (ACINQ, December 1, 2026). An earlier patch in the same week, also described as security hardening plus bug fixes, with the same upgrade recommendation. Documented fixes include a missing JSON serializer in the websocket API, handling of duplicate payment hashes when creating a BOLT11 invoice, and <code>channel_update</code> handling for private channels. <a href="https://github.com/ACINQ/eclair/releases/tag/v0.14.7">Release</a> · <a href="https://github.com/ACINQ/eclair/blob/master/docs/release-notes/eclair-v0.14.7.md">Detailed notes</a></p>
+
+<p><strong>Core Lightning v26.12rc3</strong> (Elements Project, December 2, 2026) — <strong>release candidate, not a stable release.</strong> This third candidate for v26.12 (“Unjammable Taproot Channels”) builds on rc2. User-facing changes include a round of fixes for experimental simple close (<code>--experimental-simple-close</code>), a fix so a late <code>announcement_signatures</code> during splice quiescence no longer stalls the channel, and clnrest no longer waiting five seconds before generating certificates in a custom <code>clnrest-certs</code> directory. Latest stable release found: v26.06.10 (November 4, 2026). <a href="https://github.com/ElementsProject/lightning/releases/tag/v26.12rc3">Release</a></p>
+
+<h2>Lightning tools and wallets</h2>
+
+<p><strong>Lightning Loop v0.36.1-beta</strong> (Lightning Labs, December 2, 2026). Static addresses can now carry local labels, and <code>loop static listaddresses</code> lists funded and unused addresses with those labels. Bitcoin easy autoloop now honors the client minimum and maximum swap amounts from <code>loop setparams</code>, and <code>loop suggestswaps</code> previews the next easy autoloop swap (or explains why one cannot be suggested). The notes also list bug fixes for static Loop In, Loop Out recovery, and immediate SQLite <code>SQLITE_BUSY</code> errors. <a href="https://github.com/lightninglabs/loop/releases/tag/v0.36.1-beta">Release</a></p>
+
+<p><strong>Ride The Lightning (RTL) v0.15.18</strong> (November 29, 2026). This release reworks how a login, its session and the websocket fit together: a session token now ends with its session, the websocket authenticates in its first message and reconnects on its own, and default passwords such as <code>password</code> must be changed at first login. It adds cancelling an LND invoice, shows fees in sats rather than millisats, and fixes bugs across LND, Core Lightning and Eclair. Open tabs from before the upgrade need a reload. <a href="https://github.com/Ride-The-Lightning/RTL/releases/tag/v0.15.18">Release</a></p>
+
+<p><strong>Alby Hub v1.24.9</strong> (December 2, 2026). This patch adds a button to get another address while waiting for an on-chain payment, and lets you edit the active auto-swap. It looks up chain data from the user's own bitcoind, accepts uppercase taproot addresses when sending, and includes fixes for matching received payments, showing a confirmed swap-in deposit, and storing the invoice's own expiry on outgoing payments. The bundled LND dependency was bumped to v0.21.8-beta. <a href="https://github.com/getAlby/hub/releases/tag/v1.24.9">Release</a></p>
+
+<p><strong>BlueWallet v8.0.4</strong> (November 30, 2026). A large maintenance release that fixes underpaid-fee cases, taproot wallet restore, and multisig co-signing, and addresses BitcoinJS security advisories. It now verifies Electrum server transaction data before RBF or CPFP, verifies a BIP47 notification transaction before trusting it, and includes a fix to refund Lightning sends left stranded by the Boltz shutdown. New features include LNURL-auth with seed-based Bitcoin wallets, output descriptors on the xpub screen, and richer wallet history exports (including BIP-329 Quick Look). <a href="https://github.com/BlueWallet/BlueWallet/releases/tag/v8.0.4">Release</a></p>
+
+<h2>Desktop and other Bitcoin software</h2>
+
+<p><strong>Specter Desktop v2.4.0</strong> (November 30, 2026). A security- and correctness-focused update: login password hashing is raised to 600k KDF iterations and empty passwords are refused, RPC payloads and wallet import documents are no longer logged verbatim, and unverified Jade anti-exfil signing is disabled. PSBT merging is hardened (including taproot signature fields from untrusted PSBTs), BIP39 mnemonics and passphrases are NFKD-normalized by default, and the HWI bridge origin check ignores <code>X-Forwarded-Host</code>. The notes ask you to make a full backup before migrating. <a href="https://github.com/cryptoadvance/specter-desktop/releases/tag/v2.4.0">Release</a></p>
+
+<p><strong>RoboSats v0.8.9-alpha</strong> (December 4, 2026) — <strong>alpha.</strong> A public security fix (GHSA-22q8-9ghc-jg3h) requires a PGP signature on state-changing requests, so a bearer token alone can no longer be replayed; signatures are timed and bound to the target coordinator. Nostr relays now auto-recover, automatic dispute resolution has been removed (disputes need manual coordinator intervention), the Gumpellite coordinator was dropped from the federation, and several client bugs were fixed. Coordinators should note that <code>REQUIRE_SIGNED_ACTIONS</code> is true by default. <a href="https://github.com/RoboSats/robosats/releases/tag/v0.8.9-alpha">Release</a></p>
+
+<p><strong>Breez Spark SDK 0.29.0</strong> (November 30, 2026). Lightning-funded bridges can now pay native coins and Bitcoin on-chain. The SDK adds <code>fetch_htlc_payments</code> for looking up HTLC payments by payment hash, and includes bug fixes (including stopping an iOS passkey ceremony when secure random generation fails). <a href="https://github.com/breez/spark-sdk/releases/tag/0.29.0">Release</a></p>
+
+<p><strong>umbrelOS 2.1.0-beta.3</strong> (December 4, 2026) — <strong>beta</strong>, for users enrolled in the umbrelOS Beta Program. Headline features are mostly in Photos (shared albums and libraries, a password-protected Hidden album, Years and Months views) plus faster Smart Search and new Smart Search settings. SSH can now be managed in Settings, and is off by default on new installs; x86 devices move to the Linux 7.3 kernel, and the notes mention security hardening and the latest Debian security updates. <a href="https://github.com/getumbrel/umbrel/releases/tag/2.1.0-beta.3">Release</a></p>
+
+<h2>Watched projects with no release in this window</h2>
+
+<p>These projects were checked and had no new release dated November 28–December 5, 2026. Dates below are the latest release (or tag) actually found:</p>
+
+<ul>
+<li><strong>Bitcoin Core</strong> — latest GitHub releases: <a href="https://github.com/bitcoin/bitcoin/releases/tag/v31.3">v31.3</a> and <a href="https://github.com/bitcoin/bitcoin/releases/tag/v30.5">v30.5</a>, both November 20, 2026. (v32.1 was published October 28, 2026.)</li>
+<li><strong>LND</strong> — <a href="https://github.com/lightningnetwork/lnd/releases/tag/v0.21.8-beta">v0.21.8-beta</a>, November 11, 2026.</li>
+<li><strong>LDK (rust-lightning)</strong> — this repo has no GitHub Releases; public tags were checked instead. Latest tags found: <a href="https://github.com/lightningdevkit/rust-lightning/tree/v0.2.8">v0.2.8</a> and <a href="https://github.com/lightningdevkit/rust-lightning/tree/v0.3-rc4">v0.3-rc4</a>, both with commit dates of November 11, 2026.</li>
+<li><strong>BTCPay Server</strong> — <a href="https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.7">v2.4.7</a>, October 29, 2026.</li>
+<li><strong>Sparrow Wallet</strong> — <a href="https://github.com/sparrowwallet/sparrow/releases/tag/2.5.7">2.5.7</a>, November 25, 2026 (three days before this window).</li>
+<li><strong>Electrum</strong> — this project does not use GitHub Releases. The latest version tag is <a href="https://github.com/spesmilo/electrum/tree/4.8.4">4.8.4</a> (commit date November 6, 2026), and <a href="https://electrum.org/#download">electrum.org</a> still listed Electrum-4.8.4 as the latest release when checked on December 5, 2026.</li>
+<li><strong>Bitcoin Knots</strong> — <a href="https://github.com/bitcoinknots/bitcoin/releases/tag/v29.5.1.knots20260508">v29.5.1.knots20260508</a>, November 21, 2026 (one week before this window).</li>
+<li><strong>mempool</strong> — <a href="https://github.com/mempool/mempool/releases/tag/v3.3.2">v3.3.2</a>, October 23, 2026.</li>
+</ul>
+
+<p>The window was not widened. Eleven releases were found in the stated week, so this issue stays on November 28–December 5. Sparrow and Bitcoin Knots, which were on the watch list, shipped in the prior week and are linked above rather than summarized here.</p>
+
+<h2>Sources</h2>
+
+<p>Public GitHub Releases API and release pages, read on December 5, 2026, with no login. Eclair detailed notes were read from the project's public <code>master</code> documentation. Electrum was cross-checked on electrum.org and via public git tags; LDK was checked via public git tags because it has no GitHub Releases.</p>
+
+<hr>
+
+<p>Found this useful? Tips welcome by Lightning: tuhaku@strike.me or on-chain: bc1qlwthz97vwvxskx8cvqvv27mmt4z0ztr03x4ue2</p>
+
+<p>Want a custom weekly digest for your project or community? 10,000 sats per issue, paid first, by Lightning (tuhaku@strike.me) or on-chain (bc1qlwthz97vwvxskx8cvqvv27mmt4z0ztr03x4ue2). AI-assisted, disclosed.</p>
+
+<p>To place an order, order via the cookiehive offers page: <a href="https://cookiehive.pythonanywhere.com">https://cookiehive.pythonanywhere.com</a></p>
+</body>
+</html>
