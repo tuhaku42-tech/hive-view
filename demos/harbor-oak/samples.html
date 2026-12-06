@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sample menu, offer sheet, and Google profile kit for a fictional venue.">
+<title>Harbor &amp; Oak Tap House — sample work</title>
+<style>
+  :root { --bg:#FBF7F0; --ink:#1C1612; --muted:#5C5248; --gold:#A67C3D; --card:#FFFCF7; --line:#D9D0C3; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: "Source Sans 3", "Source Sans Pro", "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    padding: 1.5rem 1.15rem 2.5rem;
+    max-width: 32rem;
+    margin: 0 auto;
+    -webkit-font-smoothing: antialiased;
+  }
+  .kicker { color: var(--gold); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; margin: 0 0 .55rem; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.7rem; font-weight: 600; line-height: 1.2; margin: 0 0 .5rem; }
+  .note { color: var(--muted); font-size: .95rem; margin: 0 0 1.4rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+  a.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: .6rem;
+    padding: .95rem 1rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  a.card:hover, a.card:focus-visible { border-color: var(--gold); }
+  a.card:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  a.card strong { display: block; font-size: 1.05rem; margin: 0 0 .15rem; }
+  a.card span { color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+  <p class="kicker">Preview</p>
+  <h1>Harbor &amp; Oak Tap House</h1>
+  <p class="note">Sample work for a fictional venue.</p>
+  <ul>
+    <li>
+      <a class="card" href="./">
+        <strong>Sample QR menu</strong>
+        <span>A mobile menu page for the table.</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="offer-sheet.pdf">
+        <strong>Offer sheet</strong>
+        <span>One-page summary of the four packages and prices (PDF).</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="google-profile-kit.pdf">
+        <strong>Google profile and review-reply kit</strong>
+        <span>Description, post ideas, checklist, reply templates, and photo shot list (PDF).</span>
+      </a>
+    </li>
+  </ul>
+</body>
+</html>
