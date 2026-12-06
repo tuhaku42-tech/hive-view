@@ -1,0 +1,14 @@
+key,manifest_id,label,page_count,language,date,title,harvested_at
+430d7ad3b74915fb,https://iiif.bodleian.ox.ac.uk/iiif/manifest/acd9492e-25fa-4286-9fe6-e0cf2fc28106.json,All Souls College Hovenden I,33,,1591-1604,The Hovenden Maps: All Souls College Estates: Volume I,2026-12-05T22:47:40-0500
+a437159c1365cfad,https://iiif.bodleian.ox.ac.uk/iiif/manifest/163fa392-a9d2-4abd-ab5e-1268d55c4d1e.json,All Souls College Hovenden II,25,,1597-1599,The Hovenden Maps: All Souls College Estates: Volume II,2026-12-05T22:47:41-0500
+34337ce7da6976d0,https://iiif.bodleian.ox.ac.uk/iiif/manifest/573bf820-1a5a-471d-b0e3-20d8a52c947c.json,All Souls College Hovenden III,15,,1588-1593,The Hovenden Maps: All Souls College Estates: Volume III,2026-12-05T22:47:42-0500
+575015ab3c73c7a5,https://iiif.bodleian.ox.ac.uk/iiif/manifest/16ad1365-373a-41c9-aa3b-06eec1310dc5.json,All Souls College Hovenden IV,19,,1588-1602,The Hovenden Maps: All Souls College Estates: Volume IV,2026-12-05T22:47:43-0500
+f7484d2f4306b721,https://iiif.bodleian.ox.ac.uk/iiif/manifest/e58706fc-3b1e-404e-9433-64926e35f8fb.json,All Souls College Hovenden V,17,,1592-1602,The Hovenden Maps: All Souls College Estates: Volume V,2026-12-05T22:47:44-0500
+c3586c381757d44c,https://iiif.bodleian.ox.ac.uk/iiif/manifest/0962ca25-66d8-4758-bbeb-07e1ee5b633e.json,All Souls College MS 288,986,Persian,26 Ṣafar 988 AH; 22 April 1580 CE,Shāhnāmah,2026-12-05T22:47:47-0500
+ffe1c5e270b11619,https://iiif.bodleian.ox.ac.uk/iiif/manifest/4c7085b2-2ae4-408d-8498-ac49c04d55b0.json,All Souls College MS 6,390,Latin,c. 1250-1260,Psalter (The 'Amesbury' Psalter),2026-12-05T22:47:45-0500
+b7975dba1460cf69,https://iiif.bodleian.ox.ac.uk/iiif/manifest/0a64c422-130e-4213-9eca-e7b880958bd0.json,All Souls College Wren,527,Latin | English,1661-1726,"The Architectural Drawings at All Souls College, Oxford: Wren and Hawksmoor",2026-12-05T22:47:49-0500
+d61cbcb4b3a60881,https://digi.vatlib.it/iiif/MSS_Pal.lat.1564/manifest.json,Pal.lat.1564,358,,sec. IX in,Agrimensores,2026-12-05T22:47:38-0500
+6a21041f0144f765,https://digi.vatlib.it/iiif/MSS_Vat.gr.1/manifest.json,Vat.gr.1,404,Greco.,sec. IX-X,,2026-12-05T22:47:34-0500
+995f35bccc306eb3,https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json,Vat.gr.1209,1555,,sec. IV,Biblia. Greco,2026-12-05T22:47:33-0500
+4f7e9a06002e5d01,https://digi.vatlib.it/iiif/MSS_Vat.gr.2/manifest.json,Vat.gr.2,168,,,,2026-12-05T22:47:35-0500
+27e2939916d5b124,https://digi.vatlib.it/iiif/MSS_Vat.lat.3225/manifest.json,Vat.lat.3225,162,,sec. IV,Opera (fragmenta),2026-12-05T22:47:37-0500

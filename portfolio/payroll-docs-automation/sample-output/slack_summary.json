@@ -1,0 +1,29 @@
+{
+  "text": "Pay cycle run 2026-12-06T03:48:09+00:00: 4 payslips, 2 invoices, 1 records need attention.",
+  "invoices": [
+    {
+      "invoice": "INV-PC-2026-12-001",
+      "client": "Contoso GmbH",
+      "currency": "EUR",
+      "total": "17541.18",
+      "file": "invoices/INV-PC-2026-12-001.pdf"
+    },
+    {
+      "invoice": "INV-PC-2026-12-002",
+      "client": "Northwind Ltd",
+      "currency": "GBP",
+      "total": "12859.19",
+      "file": "invoices/INV-PC-2026-12-002.pdf"
+    }
+  ],
+  "needs_attention": [
+    {
+      "contractor_id": "C-005",
+      "errors": [
+        "missing email",
+        "missing units",
+        "unknown currency pay_currency=XXX"
+      ]
+    }
+  ]
+}

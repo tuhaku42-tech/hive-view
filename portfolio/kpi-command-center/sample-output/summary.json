@@ -1,0 +1,137 @@
+{
+  "conversion_rate": {
+    "latest": 2.56,
+    "anomalies": 4,
+    "variance_pct": {
+      "D": 3.6,
+      "W": 0.8,
+      "M": 4.5,
+      "Q": -0.8,
+      "Y": -6.3
+    },
+    "recent_flags": [
+      {
+        "date": "2026-01-10",
+        "value": 2.41,
+        "baseline": 2.59,
+        "z": -3.04,
+        "direction": "drop"
+      },
+      {
+        "date": "2026-01-29",
+        "value": 2.32,
+        "baseline": 2.53,
+        "z": -3.45,
+        "direction": "drop"
+      },
+      {
+        "date": "2026-05-05",
+        "value": 2.49,
+        "baseline": 2.29,
+        "z": 3.11,
+        "direction": "spike"
+      },
+      {
+        "date": "2026-11-26",
+        "value": 2.65,
+        "baseline": 2.4,
+        "z": 3.35,
+        "direction": "spike"
+      }
+    ]
+  },
+  "new_customers": {
+    "latest": 25.97,
+    "anomalies": 1,
+    "variance_pct": {
+      "D": -38.9,
+      "W": -20.4,
+      "M": -85.3,
+      "Q": -29.7,
+      "Y": 446.6
+    },
+    "recent_flags": [
+      {
+        "date": "2026-02-28",
+        "value": 63.24,
+        "baseline": 34.52,
+        "z": 3.92,
+        "direction": "spike"
+      }
+    ]
+  },
+  "orders": {
+    "latest": 246.86,
+    "anomalies": 2,
+    "variance_pct": {
+      "D": -24.0,
+      "W": -19.9,
+      "M": -84.7,
+      "Q": -26.5,
+      "Y": 551.6
+    },
+    "recent_flags": [
+      {
+        "date": "2026-06-21",
+        "value": 426.33,
+        "baseline": 255.42,
+        "z": 3.8,
+        "direction": "spike"
+      },
+      {
+        "date": "2026-08-28",
+        "value": 536.53,
+        "baseline": 268.85,
+        "z": 5.54,
+        "direction": "spike"
+      }
+    ]
+  },
+  "revenue": {
+    "latest": 15027.75,
+    "anomalies": 1,
+    "variance_pct": {
+      "D": -22.4,
+      "W": -19.7,
+      "M": -84.7,
+      "Q": -25.5,
+      "Y": 562.4
+    },
+    "recent_flags": [
+      {
+        "date": "2026-11-12",
+        "value": 6478.23,
+        "baseline": 16941.95,
+        "z": -3.33,
+        "direction": "drop"
+      }
+    ]
+  },
+  "support_tickets": {
+    "latest": 48.51,
+    "anomalies": 2,
+    "variance_pct": {
+      "D": -10.3,
+      "W": -28.1,
+      "M": -86.3,
+      "Q": -29.5,
+      "Y": 447.4
+    },
+    "recent_flags": [
+      {
+        "date": "2026-02-05",
+        "value": 34.39,
+        "baseline": 49.21,
+        "z": -3.05,
+        "direction": "drop"
+      },
+      {
+        "date": "2026-08-29",
+        "value": 37.6,
+        "baseline": 50.93,
+        "z": -3.1,
+        "direction": "drop"
+      }
+    ]
+  }
+}

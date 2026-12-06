@@ -1,0 +1,137 @@
+{
+  "run_at_utc": "2026-12-06T03:48:09+00:00",
+  "fx_source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "fx_reference_date": "2026-12-04",
+  "fx_rates_eur_base": {
+    "AUD": "1.6444",
+    "BRL": "6.1604",
+    "CAD": "1.5412",
+    "CHF": "0.9223",
+    "CNY": "7.2049",
+    "CZK": "24.398",
+    "DKK": "7.4731",
+    "EUR": "1",
+    "GBP": "0.83413",
+    "HKD": "8.4613",
+    "HUF": "369.65",
+    "IDR": "19880.54",
+    "ILS": "3.5488",
+    "INR": "100.4270",
+    "ISK": "137.00",
+    "JPY": "173.95",
+    "KRW": "1425.57",
+    "MXN": "21.3902",
+    "MYR": "4.5235",
+    "NOK": "10.7485",
+    "NZD": "2.0117",
+    "PHP": "69.213",
+    "PLN": "4.4490",
+    "RON": "5.3496",
+    "SEK": "11.2360",
+    "SGD": "1.4002",
+    "THB": "36.783",
+    "TRY": "55.0820",
+    "USD": "1.0801",
+    "ZAR": "18.8890"
+  },
+  "generated": [
+    {
+      "contractor_id": "C-001",
+      "gross_rate_ccy": "5760.00",
+      "deductions_rate_ccy": "150.00",
+      "net_rate_ccy": "5610.00",
+      "gross": "5760.00",
+      "deductions": "150.00",
+      "net": "5610.00",
+      "fx_pay": "1.000000",
+      "bill_amount": "6155.88",
+      "fx_bill": "0.834130",
+      "pay_currency": "EUR",
+      "files": [
+        "payslips/C-001_PC-2026-12.pdf",
+        "payment-advice/C-001_PC-2026-12.pdf",
+        "email-drafts/C-001_PC-2026-12.eml"
+      ]
+    },
+    {
+      "contractor_id": "C-002",
+      "gross_rate_ccy": "6300.00",
+      "deductions_rate_ccy": "0.00",
+      "net_rate_ccy": "6300.00",
+      "gross": "110175.63",
+      "deductions": "0.00",
+      "net": "110175.63",
+      "fx_pay": "17.488196",
+      "bill_amount": "6703.31",
+      "fx_bill": "0.772271",
+      "pay_currency": "ZAR",
+      "files": [
+        "payslips/C-002_PC-2026-12.pdf",
+        "payment-advice/C-002_PC-2026-12.pdf",
+        "email-drafts/C-002_PC-2026-12.eml"
+      ]
+    },
+    {
+      "contractor_id": "C-003",
+      "gross_rate_ccy": "8000.00",
+      "deductions_rate_ccy": "250.00",
+      "net_rate_ccy": "7750.00",
+      "gross": "8000.00",
+      "deductions": "250.00",
+      "net": "7750.00",
+      "fx_pay": "1.000000",
+      "bill_amount": "9628.74",
+      "fx_bill": "0.925840",
+      "pay_currency": "USD",
+      "files": [
+        "payslips/C-003_PC-2026-12.pdf",
+        "payment-advice/C-003_PC-2026-12.pdf",
+        "email-drafts/C-003_PC-2026-12.eml"
+      ]
+    },
+    {
+      "contractor_id": "C-004",
+      "gross_rate_ccy": "4560.00",
+      "deductions_rate_ccy": "80.00",
+      "net_rate_ccy": "4480.00",
+      "gross": "4560.00",
+      "deductions": "80.00",
+      "net": "4480.00",
+      "fx_pay": "1.000000",
+      "bill_amount": "7912.44",
+      "fx_bill": "1.198854",
+      "pay_currency": "GBP",
+      "files": [
+        "payslips/C-004_PC-2026-12.pdf",
+        "payment-advice/C-004_PC-2026-12.pdf",
+        "email-drafts/C-004_PC-2026-12.eml"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "contractor_id": "C-005",
+      "errors": [
+        "missing email",
+        "missing units",
+        "unknown currency pay_currency=XXX"
+      ]
+    }
+  ],
+  "invoices": [
+    {
+      "invoice": "INV-PC-2026-12-001",
+      "client": "Contoso GmbH",
+      "currency": "EUR",
+      "total": "17541.18",
+      "file": "invoices/INV-PC-2026-12-001.pdf"
+    },
+    {
+      "invoice": "INV-PC-2026-12-002",
+      "client": "Northwind Ltd",
+      "currency": "GBP",
+      "total": "12859.19",
+      "file": "invoices/INV-PC-2026-12-002.pdf"
+    }
+  ]
+}

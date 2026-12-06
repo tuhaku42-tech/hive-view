@@ -1,0 +1,241 @@
+[
+  {
+    "key": "430d7ad3b74915fb",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/acd9492e-25fa-4286-9fe6-e0cf2fc28106.json",
+    "label": "All Souls College Hovenden I",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/acd9492e-25fa-4286-9fe6-e0cf2fc28106/\">View on Digital Bodleian</a></span>",
+      "Related Resource": "<a href=\"http://library.asc.ox.ac.uk/hovenden/\">The Hovenden Maps - The Library, All Souls College</a>",
+      "Title": "The Hovenden Maps: All Souls College Estates: Volume I",
+      "Shelfmark": "All Souls College Hovenden I",
+      "Cartographer": "Langdon, Thomas | Clerke, Thomas",
+      "Patron": "All Souls College, Oxford | Hovenden, Robert",
+      "Date Statement": "1591-1604",
+      "Place of Origin": "England, Oxford",
+      "Description": "Estate maps of All Souls College, commissioned by Robert Hovenden. First of five portfolio volumes.",
+      "Contents": "Maps of estates at Oxford, Padbury, Maids Morton, Weedon Weston, Wappenham, Whadborough, Bosyate (Northants), Salford and Holcote.",
+      "Collection": "Early Modern Manuscripts and Archives | Maps and Atlases",
+      "Record Created": "2021-10-27T13:30:59+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 33
+  },
+  {
+    "key": "a437159c1365cfad",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/163fa392-a9d2-4abd-ab5e-1268d55c4d1e.json",
+    "label": "All Souls College Hovenden II",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/163fa392-a9d2-4abd-ab5e-1268d55c4d1e/\">View on Digital Bodleian</a></span>",
+      "Related Resource": "<a href=\"http://library.asc.ox.ac.uk/hovenden/\">The Hovenden Maps - The Library, All Souls College</a>",
+      "Title": "The Hovenden Maps: All Souls College Estates: Volume II",
+      "Shelfmark": "All Souls College Hovenden II",
+      "Cartographer": "Langdon, Thomas",
+      "Patron": "All Souls College, Oxford | Hovenden, Robert",
+      "Date Statement": "1597-1599",
+      "Place of Origin": "England, Oxford",
+      "Description": "Estate maps of All Souls College, commissioned by Robert Hovenden. Second of five portfolio volumes.",
+      "Contents": "Maps of estates at Edgeware, Kingsbury, Hendon and Harlesden.",
+      "Collection": "Early Modern Manuscripts and Archives | Maps and Atlases",
+      "Record Created": "2021-10-28T15:51:26+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 25
+  },
+  {
+    "key": "34337ce7da6976d0",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/573bf820-1a5a-471d-b0e3-20d8a52c947c.json",
+    "label": "All Souls College Hovenden III",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/573bf820-1a5a-471d-b0e3-20d8a52c947c/\">View on Digital Bodleian</a></span>",
+      "Related Resource": "<a href=\"http://library.asc.ox.ac.uk/hovenden/\">The Hovenden Maps - The Library, All Souls College</a>",
+      "Title": "The Hovenden Maps: All Souls College Estates: Volume III",
+      "Shelfmark": "All Souls College Hovenden III",
+      "Cartographer": "Langdon, Thomas | Clerke, Thomas",
+      "Patron": "All Souls College, Oxford | Hovenden, Robert",
+      "Date Statement": "1588-1593",
+      "Place of Origin": "England, Oxford",
+      "Description": "Estate maps of All Souls College, commissioned by Robert Hovenden. Third of five portfolio volumes.",
+      "Contents": "Maps of estates at Horsham, Rainham, Scotney, Newchurch, Newlands and Romney Marsh.",
+      "Collection": "Early Modern Manuscripts and Archives | Maps and Atlases",
+      "Record Created": "2021-10-28T15:52:25+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 15
+  },
+  {
+    "key": "575015ab3c73c7a5",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/16ad1365-373a-41c9-aa3b-06eec1310dc5.json",
+    "label": "All Souls College Hovenden IV",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/16ad1365-373a-41c9-aa3b-06eec1310dc5/\">View on Digital Bodleian</a></span>",
+      "Related Resource": "<a href=\"http://library.asc.ox.ac.uk/hovenden/\">The Hovenden Maps - The Library, All Souls College</a>",
+      "Title": "The Hovenden Maps: All Souls College Estates: Volume IV",
+      "Shelfmark": "All Souls College Hovenden IV",
+      "Cartographer": "Langdon, Thomas",
+      "Patron": "All Souls College, Oxford | Hovenden, Robert",
+      "Date Statement": "1588-1602",
+      "Place of Origin": "England, Oxford",
+      "Description": "Estate maps of All Souls College, commissioned by Robert Hovenden. Fourth of five portfolio volumes.",
+      "Contents": "Maps of estates at Crendon, Lewknor, Wheatley, Stanton Harcourt, Oxford, Langley Marish and South Petherton.",
+      "Collection": "Early Modern Manuscripts and Archives | Maps and Atlases",
+      "Record Created": "2021-10-28T15:53:45+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 19
+  },
+  {
+    "key": "f7484d2f4306b721",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/e58706fc-3b1e-404e-9433-64926e35f8fb.json",
+    "label": "All Souls College Hovenden V",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/e58706fc-3b1e-404e-9433-64926e35f8fb/\">View on Digital Bodleian</a></span>",
+      "Related Resource": "<a href=\"http://library.asc.ox.ac.uk/hovenden/\">The Hovenden Maps - The Library, All Souls College</a>",
+      "Title": "The Hovenden Maps: All Souls College Estates: Volume V",
+      "Shelfmark": "All Souls College Hovenden V",
+      "Cartographer": "Langdon, Thomas | Clerke, Thomas",
+      "Patron": "All Souls College, Oxford | Hovenden, Robert",
+      "Date Statement": "1592-1602",
+      "Place of Origin": "England, Oxford",
+      "Description": "Estate maps of All Souls College, commissioned by Robert Hovenden. Fifth of five portfolio volumes.",
+      "Contents": "Maps of estates at Alberbury, Higham, Newington, Newchurch, Romney Marsh, Scotney and Whadborough.",
+      "Collection": "Early Modern Manuscripts and Archives | Maps and Atlases",
+      "Record Created": "2021-10-28T15:58:32+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 17
+  },
+  {
+    "key": "c3586c381757d44c",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/0962ca25-66d8-4758-bbeb-07e1ee5b633e.json",
+    "label": "All Souls College MS 288",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/0962ca25-66d8-4758-bbeb-07e1ee5b633e/\">View on Digital Bodleian</a></span>",
+      "Title": "Shāhnāmah",
+      "Shelfmark": "All Souls College MS 288",
+      "Author": "Firdawsī",
+      "Language": "Persian",
+      "Date Statement": "26 Ṣafar 988 AH; 22 April 1580 CE",
+      "Materials": "Handmade paper, lightly burnished",
+      "Layout": "Writing space: 23.5 × 14 cm.",
+      "Hand": "Nastaʿlīq script in the main text and marginalia. Multiple hands in marginalia. Post-colophon by a later hand.",
+      "Extent": "ff. ii + 487 + ii.",
+      "Dimensions": "35 × 33.3 × 5 cm (size of binding). 35 × 23.5 cm (size of leaf).",
+      "Decoration": "Golden ink for chapter headings and other titles. Illustrations.",
+      "Binding": "Leather binding, gilded and tooled. One central medallion with two vertical lockets and two horizontal lockets, and fore-edges decorated with corner patterns.",
+      "Origin Note": "According to a colophon appearing at the end of the manuscript, the manuscript was completed on 26 Ṣafar 988 AH, which is 22 April 1580 CE (or 12 April 1580 of the Julian calendar).",
+      "Record Origin": "Description provided by Dr. Pranav Prakash.",
+      "Collection": "Persian Manuscripts",
+      "Record Created": "2026-08-11T14:27:06+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 986
+  },
+  {
+    "key": "ffe1c5e270b11619",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/4c7085b2-2ae4-408d-8498-ac49c04d55b0.json",
+    "label": "All Souls College MS 6",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/4c7085b2-2ae4-408d-8498-ac49c04d55b0/\">View on Digital Bodleian</a></span>",
+      "Title": "Psalter (The 'Amesbury' Psalter)",
+      "Shelfmark": "All Souls College MS 6",
+      "Annotator": "Lysons, Daniel, 1727-1800 | Grandison, John, 1292?-1369",
+      "Former Owner": "Mandey, Robert | Grandison, John, 1292?-1369",
+      "Donor": "Lysons, Daniel, 1727-1800",
+      "Language": "Latin",
+      "Date Statement": "c. 1250-1260",
+      "Place of Origin": "England",
+      "Contents": "Illustrations (ff. 1–4). Calendar (ff. 5r–10v). Psalms (ff. 11r–159r). Canticles (ff. 159r–173r). Kyrie, litany (ff. 173r–177v). Office of the Dead, Commemoration of Souls (ff. 178r–186v).",
+      "Contents Note": "Annotations, notes, deletions, reinsertions, and additions by John Grandisson (14th century) and Robert Mandey (17th century).",
+      "Materials": "Parchment",
+      "Layout": "Ruled in pencil, folded FSOS. Pricked in inner and outer margins and for verticals. One column of 20 lines, written space 190 × 120 mm.",
+      "Hand": "Gothic quadrata bookhand, one hand except for additions and rewriting.",
+      "Musical Notation": "Notation for some antiphons (neums in square notation).",
+      "Extent": "ff. ii (modern paper) + ii (membrane) + 186 (membrane) + I (membrane) + II (modern paper).",
+      "Dimensions": "305 × 210 mm.",
+      "Decoration": "Four full-page minatures with burnished gold backgrounds (ff. 1–4), large historiated initials at liturgical divisions and before the first canticle. Illuminated two-line initials begin each psalm and canticle, flourished red and blue lombards begin verses. The first words folowing major initials are in gold capital against blue and red grounds. Ornamental linefillers (red, blue, green, gold).",
+      "Binding": "Sewn on five bands between bevel-edged millboards covered with blind- and gold-stamped and tooled dark brown morocco leather, 19th century.",
+      "Provenance": "Probable connection to the Benedictine priory of Amesbury (conflicting evidence); by the mid-14th century in the hands of John Grandisson, Bishop of Exeter 1327-69 (additions and evidence of use throughout); possibly the same psalter with secundo folio 'ego autem' listed in Exeter Cathedral inventory of 1506; in the hands of Robert Mandey (signature, f. iv r, annotations throughout) early-17th century; institutional pressmark (C.ij.10) on f. iii r); given to All Souls by Daniel Lysons, 1772 (inscription, f. iii r). All Souls library identifications: bookplate no. 2 (front pastedown); 'M.S. 6', 'vv.3.2' (deleted); 'L.R. 1.d.5' (f. iv); '8.3' (f. iii r).",
+      "Origin Note": "Probable Salisbury area origin.",
+      "Record Origin": "Description abbreviated from Andrew G. Watson, A Descriptive Catalogue of the Medieval Manuscripts of All Souls College Oxford (Oxford, 1997), pp. 13-15.",
+      "Collection": "Western Medieval Manuscripts",
+      "Record Created": "2025-07-02T10:34:54+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 390
+  },
+  {
+    "key": "b7975dba1460cf69",
+    "manifest_id": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/0a64c422-130e-4213-9eca-e7b880958bd0.json",
+    "label": "All Souls College Wren",
+    "metadata": {
+      "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/0a64c422-130e-4213-9eca-e7b880958bd0/\">View on Digital Bodleian</a></span>",
+      "Title": "The Architectural Drawings at All Souls College, Oxford: Wren and Hawksmoor",
+      "Shelfmark": "All Souls College Wren",
+      "Draughtsman": "Grumbold, Robert, 1639-1720 (?) | Pearce, Edward, approximately 1635-1695 | Streater, Robert, 1621-1679 (?) | [non-office hand] | Hooke, Robert, 1635-1703 (?) | Cibber, Caius Gabriel, 1630-1700 | Unknown draughtsman | John Hopson (?) | Laine, Thomas, approximately 1652-1683 | Wren, Christopher, Sir, 1632-1723 | Woodroofe, Edward, approximately 1622-1672 | Hawksmoor, Nicholas, 1661-1736 (?) | Hooke, Robert, 1635-1703 | Wren, Christopher, 1675-1747 | Talman, William, 1650-1719 (?) | Dickinson, William, approximately 1671-1725 | Hawksmoor, Nicholas, 1661-1736 | Gibbons, Grinling, 1648-1721 | [office hand] | Wren, Christopher, Sir, 1632-1723 (?)",
+      "Language": "Latin | English",
+      "Date Statement": "1661-1726",
+      "Collection": "Early Modern Manuscripts and Archives | Architectural Prints and Drawings",
+      "Record Created": "2019-08-22T11:56:16+00:00",
+      "Holding Institution": "All Souls College, University of Oxford"
+    },
+    "page_count": 527
+  },
+  {
+    "key": "d61cbcb4b3a60881",
+    "manifest_id": "https://digi.vatlib.it/iiif/MSS_Pal.lat.1564/manifest.json",
+    "label": "Pal.lat.1564",
+    "metadata": {
+      "Shelfmark": "Pal.lat.1564",
+      "Title": "Agrimensores",
+      "Date": "sec. IX in",
+      "Place": "Bassa Renania"
+    },
+    "page_count": 358
+  },
+  {
+    "key": "6a21041f0144f765",
+    "manifest_id": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1/manifest.json",
+    "label": "Vat.gr.1",
+    "metadata": {
+      "Shelfmark": "Vat.gr.1",
+      "Other Name": "Mai, Angelo, card., 1782-1854",
+      "Date": "sec. IX-X",
+      "Language": "Greco.",
+      "Contributor": "<a href='http://bav.bodleian.ox.ac.uk/' target='_blank'>Polonsky Foundation Digitization Project</a>"
+    },
+    "page_count": 404
+  },
+  {
+    "key": "995f35bccc306eb3",
+    "manifest_id": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json",
+    "label": "Vat.gr.1209",
+    "metadata": {
+      "Shelfmark": "Vat.gr.1209",
+      "Title": "Biblia. Greco",
+      "Date": "sec. IV"
+    },
+    "page_count": 1555
+  },
+  {
+    "key": "4f7e9a06002e5d01",
+    "manifest_id": "https://digi.vatlib.it/iiif/MSS_Vat.gr.2/manifest.json",
+    "label": "Vat.gr.2",
+    "metadata": {
+      "Shelfmark": "Vat.gr.2"
+    },
+    "page_count": 168
+  },
+  {
+    "key": "27e2939916d5b124",
+    "manifest_id": "https://digi.vatlib.it/iiif/MSS_Vat.lat.3225/manifest.json",
+    "label": "Vat.lat.3225",
+    "metadata": {
+      "Shelfmark": "Vat.lat.3225",
+      "Author": "Vergilius Maro, Publius, 70-19 a.C.",
+      "Title": "Opera (fragmenta)",
+      "Date": "sec. IV",
+      "Contributor": "NTT DATA"
+    },
+    "page_count": 162
+  }
+]

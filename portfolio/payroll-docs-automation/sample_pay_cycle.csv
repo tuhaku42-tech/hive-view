@@ -1,0 +1,6 @@
+contractor_id,name,email,client,client_billing_currency,pay_currency,unit,units,rate,rate_currency,deductions,bill_rate,pay_date,reference
+C-001,Alex Rivera,alex@example.com,Northwind Ltd,GBP,EUR,day,18,320,EUR,150,410,2026-12-15,PC-2026-12
+C-002,Sam Okafor,sam@example.com,Northwind Ltd,GBP,ZAR,hour,140,45,USD,0,62,2026-12-15,PC-2026-12
+C-003,Mia Chen,mia@example.com,Contoso GmbH,EUR,USD,day,20,400,USD,250,520,2026-12-15,PC-2026-12
+C-004,Lee Patel,lee@example.com,Contoso GmbH,EUR,GBP,hour,120,38,GBP,80,55,2026-12-15,PC-2026-12
+C-005,Broken Record,,Contoso GmbH,EUR,XXX,day,,300,EUR,0,400,2026-12-15,PC-2026-12
